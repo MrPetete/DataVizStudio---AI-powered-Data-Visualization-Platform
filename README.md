@@ -217,16 +217,6 @@ The platform works well with:
 - Financial data (date, stock, price, volume)
 - Survey results (respondent, questions, ratings)
 
-## Demo Screenshots
-
-*Note: Add screenshots during final documentation*
-
-## Team
-
-- [Your Name] - Full Stack Development
-- [Team Member 2] - [Role]
-- [Team Member 3] - [Role]
-
 ## License
 
 MIT License
@@ -235,4 +225,4 @@ MIT License
 
 - Course: Artificial Intelligence - Final Project
 - Date: April 2026
-- AI Tools Used: [List the AI tools you used during development]
+- AI Tools Used: QWEN - Run on Linux Mint
